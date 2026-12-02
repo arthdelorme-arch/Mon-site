@@ -55,3 +55,6 @@ dialog::backdrop{background:#0008}
   .cover{overflow:hidden;grid-template-columns:minmax(0,1fr)}
   .cover-stage{width:160vw}
 }
+
+/* Flèches dessinées pour éviter leur conversion en emoji sur iPhone. */
+.cover-contact .contact-arrow{display:inline-block;width:.85em;height:.85em;vertical-align:-.03em;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
