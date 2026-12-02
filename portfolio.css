@@ -49,3 +49,9 @@ dialog::backdrop{background:#0008}
 
 /* La grille reprend les vignettes InDesign dans l’ordre défini pour le site. */
 .desktop-grid{container-type:inline-size}.desktop-grid .grid-links::before{content:"";position:absolute;inset:14% 0 0;background:#fff}.desktop-grid .grid-links button{height:auto!important;display:block;padding:0;text-align:left;color:#111}.desktop-grid .grid-links button img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}.desktop-grid .grid-links button span{display:block;margin-top:.25cqw;font-size:.94cqw;line-height:1.15;white-space:nowrap;text-transform:uppercase;font-weight:500}.desktop-grid .grid-links button:hover{outline:3px solid #111;outline-offset:4px}
+
+/* Agrandit la composition InDesign sur les écrans de téléphone. */
+@media (max-width:700px){
+  .cover{overflow:hidden;grid-template-columns:minmax(0,1fr)}
+  .cover-stage{width:160vw}
+}
