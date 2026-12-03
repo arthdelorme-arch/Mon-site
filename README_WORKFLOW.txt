@@ -4,6 +4,6 @@ La référence est INDESIGN/Site_portfolio_harmonise.indd. La couverture, les de
 
 Les textes en trois paragraphes sont dans descriptions-indesign.js ; projets.js conserve les informations de chaque projet et l’ordre du site. Les logiciels affichés sur les fiches sont définis dans portfolio.js. Les visuels des neuf collages (moodboards/projet-XX.jpg), de la couverture (grille/couverture-indesign.jpg) et les vignettes (grille/vignette-XX.jpg) proviennent de la maquette InDesign. Les identifiants XX restent ceux d’origine : 01 Wood, 02 Laylow, 03 Bic, 04 Tarantino, 05 Couloir 53, 06 Ravage, 07 Pochette DVD, 08 Stay House, 09 Playtime.
 
-Sur chaque fiche, la vidéo YouTube est affichée en premier lorsqu’elle existe, puis viennent le montage et les images individuelles disponibles. Les flèches du média permettent de parcourir ces éléments dans les deux sens ; les flèches en haut du panneau passent d’un projet à l’autre.
+Sur chaque fiche, la vidéo YouTube est affichée en premier lorsqu’elle existe, puis viennent le montage et les images individuelles disponibles. La flèche du média permet de parcourir ces éléments en boucle ; les flèches en haut du panneau passent d’un projet à l’autre.
 
 Après modification des textes, noms ou projets, synchroniser les données, puis exécuter node outils/generer-seo.cjs pour régénérer les pages de projet et le sitemap. Les pages de projet ouvrent la même fiche que la grille. Un aperçu local se lance avec python3 -m http.server 8000 depuis ce dossier. La publication sur GitHub est distincte de l’aperçu local.

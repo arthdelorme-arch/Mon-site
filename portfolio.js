@@ -17,7 +17,7 @@ const toolsByProject = [
   'After Effects / Photoshop\n/ Illustrator / InDesign'
 ];
 const labels = ['WOOD AND VOLUME','RAVAGE','POCHETTE DVD','COULOIR 53','GÉNÉRIQUE LAYLOW','BIC BROSSE','TARANTINO','PLAY TIME','STAY HOUSE'];
-const counts = [8,5,4,5,5,5,6,0,0];
+const counts = [8,5,4,5,5,5,6,4,5];
 const slugBySource = ['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime'];
 let current = 0, lastTrigger = null, slideIndex = 0, slides = [];
 
@@ -56,7 +56,6 @@ function renderProject(index){
   slideIndex=0;showSlide();
 }
 function openProject(index,trigger){lastTrigger=trigger;renderProject(index);document.body.classList.add('dialog-open');dialog.showModal();document.getElementById('close-dialog').focus();}
-document.getElementById('media-prev').addEventListener('click',()=>{slideIndex=(slideIndex-1+slides.length)%slides.length;showSlide();});
 document.getElementById('media-next').addEventListener('click',()=>{slideIndex=(slideIndex+1)%slides.length;showSlide();});
 document.getElementById('previous-project').addEventListener('click',()=>renderProject(current-1));
 document.getElementById('next-project').addEventListener('click',()=>renderProject(current+1));
