@@ -70,3 +70,13 @@ footer{border-top:1px solid #ddd;display:flex;justify-content:space-between;gap:
 
 /* Agrandit le logo de la couverture sur téléphone. */
 @media(max-width:700px){.cover{overflow:hidden;grid-template-columns:minmax(0,1fr)}.cover img{width:160vw;max-width:none;max-height:none;justify-self:center}}
+
+/* Flèches de projet centrées et commande média discrète sur téléphone. */
+.project-controls{left:14%;right:4%;width:auto;justify-content:center;gap:clamp(20px,2.1vw,40px)}
+.project-controls button:last-child{position:absolute;right:-4%;top:50%;transform:translateY(-50%)}
+@media(max-width:700px){
+ .project-controls{left:0;right:0;width:100%;justify-content:center;gap:36px}
+ .project-controls button:last-child{right:12px}
+ .media-next{position:static;left:auto;right:auto;top:auto;align-self:flex-end;margin:6px 16px 0 0;width:36px;height:36px;flex:none;border:1px solid #ccc;border-radius:50%;background:#fff;font-size:30px;line-height:30px}
+ .project-details{padding-top:12px}
+}
