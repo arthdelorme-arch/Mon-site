@@ -41,7 +41,7 @@ function showSlide(){
     el.title=`Vidéo : ${project.nom}`;el.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';el.allowFullscreen=true;
     media.append(el);
     const link=document.createElement('a');link.href=`https://www.youtube.com/watch?v=${encodeURIComponent(project.video)}`;link.textContent='Regarder sur YouTube';link.target='_blank';link.rel='noopener noreferrer';media.append(link);
-  }else{el=document.createElement('img');el.className=item.type==='moodboard'?'moodboard-image':'individual-image';el.src=item.url;el.alt=item.type==='moodboard'?`Montage visuel : ${project.nom}`:`${project.nom} — visuel ${slideIndex+1}`;media.append(el);}
+  }else{el=document.createElement('img');el.className=item.type==='moodboard'?'moodboard-image':'individual-image';el.src=item.url;el.alt=item.type==='moodboard'?`Montage visuel : ${project.nom}`:`${project.nom} — visuel ${slideIndex+1}`;media.append(el);if(item.type==='moodboard' && ordreProjets[current]===8){const detail=document.createElement('img');detail.className='playtime-moodboard-detail';detail.src='images-moodboards/projet-09/05.jpg';detail.alt='';detail.setAttribute('aria-hidden','true');media.append(detail);}}
 }
 function renderProject(index){
   current=(index+ordreProjets.length)%ordreProjets.length;

@@ -94,3 +94,6 @@ footer{border-top:1px solid #ddd;display:flex;justify-content:space-between;gap:
 .media-controls button svg{display:block;width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .media-next{display:grid;place-items:center}
 @media(max-width:700px){.media-controls button svg{width:20px;height:20px}}
+
+/* Image d’origine du générique dans le moodboard Playtime. */
+.project-visual img.playtime-moodboard-detail{position:absolute;left:62.22%;top:0;width:37.78%;height:25.74%;object-fit:contain;background:#ebe9de}
