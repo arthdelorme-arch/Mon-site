@@ -10,11 +10,11 @@ function makeButton(project,index){const b=document.createElement('button');b.ty
 ordreProjets.forEach((sourceIndex,index)=>{
  const project=projets[sourceIndex];
  const button=makeButton(project,index), col=index%4, row=Math.floor(index/4);
- Object.assign(button.style,{left:`${(120+col*440)/1920*100}%`,top:`${(192+row*456)/1080*100}%`,width:`${360/1920*100}%`,height:`${390/1080*100}%`});const img=document.createElement('img'), caption=document.createElement('span'); img.src=`grille/vignette-${String(sourceIndex+1).padStart(2,'0')}.jpg`; img.alt=''; img.width=img.height=360; caption.textContent=`${String(index+1).padStart(2,'0')}  ${project.nom}`; button.append(img,caption);gridLinks.append(button);
+ /* position handled by CSS */ /* Object.assign(button.style,{left:`${(120+col*440)/1920*100}%`,top:`${(192+row*456)/1080*100}%`,width:`${360/1920*100}%`,height:`${390/1080*100}%`}); */const img=document.createElement('img'), caption=document.createElement('span'); img.src=`grille/vignette-${String(sourceIndex+1).padStart(2,'0')}.jpg`; img.alt=''; img.width=img.height=360; caption.textContent=`${String(index+1).padStart(2,'0')}  ${project.nom}`; button.append(img,caption);gridLinks.append(button);
  const mobile=mobileGrid.children[index]; if (mobile) mobile.addEventListener('click',()=>openProject(index,mobile));
 });
 // Les pages 3 à 9 du document sont les moodboards des projets 1 à 7.
-const imagesMoodboard = [8, 5, 4, 5, 5, 5, 6].map((count, project) =>
+const imagesMoodboard = [8, 5, 4, 5, 5, 5, 6, 0, 0].map((count, project) =>
   Array.from({length: count}, (_, i) => `images-moodboards/projet-${String(project + 1).padStart(2, '0')}/${String(i + 1).padStart(2, '0')}.jpg`)
 );
 function renderProject(index){
