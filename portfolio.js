@@ -17,7 +17,7 @@ const toolsByProject = [
   'After Effects / Photoshop\n/ Illustrator / InDesign'
 ];
 const labels = ['WOOD AND VOLUME','RAVAGE','POCHETTE DVD','COULOIR 53','GÉNÉRIQUE LAYLOW','BIC BROSSE','TARANTINO','PLAY TIME','STAY HOUSE'];
-const counts = [8,5,4,5,5,5,6,4,5];
+const counts = [9,5,4,5,5,5,6,4,5];
 const slugBySource = ['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime'];
 let current = 0, lastTrigger = null, slideIndex = 0, slides = [];
 

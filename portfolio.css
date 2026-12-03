@@ -89,3 +89,8 @@ footer{border-top:1px solid #ddd;display:flex;justify-content:space-between;gap:
  .media-controls .media-prev,.media-controls .media-next{display:flex;position:static;align-items:center;justify-content:center;flex:none;margin:0;width:40px;height:40px;padding:0;border:1px solid #bbb;border-radius:0;background:#fff;color:#111;cursor:pointer;font:400 32px/1 Arial,sans-serif}
  .media-controls button:hover{background:#eee}.media-controls button:focus-visible{outline:2px solid #111;outline-offset:2px}
 }
+
+/* Chevrons vectoriels centrés dans leurs boutons. */
+.media-controls button svg{display:block;width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.media-next{display:grid;place-items:center}
+@media(max-width:700px){.media-controls button svg{width:20px;height:20px}}
