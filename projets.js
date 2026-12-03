@@ -1,4 +1,4 @@
-// Contenu des fiches projet. Images issues des exports InDesign.
+// Données du portfolio et ordre de la maquette InDesign.
 const projets = [
   {
     "nom": "Wood and Volume",
@@ -87,5 +87,4 @@ const projets = [
   }
 ];
 
-// Ordre d’affichage des projets.
-const ordreProjets = [0,5,6,4,1,2,3,7,8];
+const ordreProjets = [0,5,6,4,1,2,3,8,7];
