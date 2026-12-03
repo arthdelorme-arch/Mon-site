@@ -56,6 +56,7 @@ function renderProject(index){
   slideIndex=0;showSlide();
 }
 function openProject(index,trigger){lastTrigger=trigger;renderProject(index);document.body.classList.add('dialog-open');dialog.showModal();document.getElementById('close-dialog').focus();}
+document.getElementById('media-prev').addEventListener('click',()=>{slideIndex=(slideIndex-1+slides.length)%slides.length;showSlide();});
 document.getElementById('media-next').addEventListener('click',()=>{slideIndex=(slideIndex+1)%slides.length;showSlide();});
 document.getElementById('previous-project').addEventListener('click',()=>renderProject(current-1));
 document.getElementById('next-project').addEventListener('click',()=>renderProject(current+1));

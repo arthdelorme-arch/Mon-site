@@ -80,3 +80,12 @@ footer{border-top:1px solid #ddd;display:flex;justify-content:space-between;gap:
  .media-next{position:static;left:auto;right:auto;top:auto;align-self:flex-end;margin:6px 16px 0 0;width:36px;height:36px;flex:none;border:1px solid #ccc;border-radius:50%;background:#fff;font-size:30px;line-height:30px}
  .project-details{padding-top:12px}
 }
+
+/* Navigation des médias sur téléphone. */
+.media-controls{display:contents}.media-prev{display:none}
+@media(max-width:700px){
+ .project-controls #previous-project,.project-controls #next-project{display:none}
+ .media-controls{display:flex;width:100%;justify-content:space-between;align-items:center;padding:6px 16px 0;flex:none}
+ .media-controls .media-prev,.media-controls .media-next{display:flex;position:static;align-items:center;justify-content:center;flex:none;margin:0;width:40px;height:40px;padding:0;border:1px solid #bbb;border-radius:0;background:#fff;color:#111;cursor:pointer;font:400 32px/1 Arial,sans-serif}
+ .media-controls button:hover{background:#eee}.media-controls button:focus-visible{outline:2px solid #111;outline-offset:2px}
+}
