@@ -35,9 +35,9 @@ dialog::backdrop{background:#000b}
 .project-visual a{position:absolute;bottom:12px;right:15px;color:#fff;background:#111b;padding:7px;font:12px Arial,sans-serif}
 @media(max-width:700px){
  .cover{min-height:100svh}.cover img{width:100%}
- .grid-page{width:100%;aspect-ratio:auto;margin:0;padding:26px 18px 0}.grid-page-first{padding-top:45px}.grid-page-second{padding-bottom:72px}
+ .grid-page{width:100%;aspect-ratio:auto;margin:0;padding:26px 18px 0}.grid-page-first{padding-top:45px}.grid-page-second{padding-top:20px;padding-bottom:72px}
  .grid-header{position:static;margin-bottom:32px;gap:12px}.grid-header strong{font-size:17px}.grid-header span{font-size:10px;white-space:nowrap}
- .project-grid{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 9px}.project-grid button{position:static;width:100%}.project-grid span{font-size:10px;white-space:normal}
+ .project-grid{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 9px}.project-grid button{position:static;width:100%}.project-grid span{font-size:10px;white-space:normal}
  dialog{width:100%;height:100svh;max-height:100svh;aspect-ratio:auto;overflow:auto}
  .project-layout{height:auto;min-height:100%;display:flex;flex-direction:column}
  .project-visual{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1260/1080;margin-top:55px;flex:none}.project-visual img{object-fit:cover}
