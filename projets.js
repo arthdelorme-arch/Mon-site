@@ -84,7 +84,16 @@ const projets = [
       "J’ai conçu une affiche et un générique pour traduire cet univers visuel.",
       "Pour les réaliser, je me suis inspiré des affiches des années 1970 et du mix-médias."
     ]
+  },
+  {
+    "nom": "Anatomie du geste",
+    "video": "UIN7gNaNCRo",
+    "description": [
+      "Réalisé lors d’un workshop en partenariat avec le Centre national de la danse, ce projet met en valeur ses archives numériques à travers une exploration du mouvement.",
+      "Le travail associe tracking, montage et retouche vidéo à la création de signes et d’assets, ainsi qu’à la direction artistique, à la charte graphique et à la typographie.",
+      "ASCII, blobs, HUD design, tracking et couleurs RVB composent un langage visuel inspiré des codes et des textures du numérique."
+    ]
   }
 ];
 
-const ordreProjets = [0,5,6,4,1,2,3,8,7];
+const ordreProjets = [0,5,6,4,1,2,9,8,3,7];

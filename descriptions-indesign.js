@@ -43,5 +43,10 @@ const descriptionsInDesign = [
     "Réalisé dans le cadre d’un cours, Playtime consistait à recréer la direction artistique d’un film imposé. L’objectif était de faire ressentir son atmosphère, entre absurde et satire du monde industriel.",
     "J’ai conçu une affiche et un générique pour traduire cet univers visuel.",
     "Pour les réaliser, je me suis inspiré des affiches des années 1970 et du mix-médias."
+  ],
+  [
+    "Réalisé lors d’un workshop en partenariat avec le Centre national de la danse, ce projet met en valeur ses archives numériques à travers une exploration du mouvement.",
+    "Le travail associe tracking, montage et retouche vidéo à la création de signes et d’assets, ainsi qu’à la direction artistique, à la charte graphique et à la typographie.",
+    "ASCII, blobs, HUD design, tracking et couleurs RVB composent un langage visuel inspiré des codes et des textures du numérique."
   ]
 ];

@@ -1,7 +1,7 @@
 const fs=require('fs'),vm=require('vm'),path=require('path');
 const root=path.resolve(__dirname,'..');
 const data=vm.runInNewContext(fs.readFileSync(path.join(root,'projets.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'descriptions-indesign.js'),'utf8')+'\n({projets,descriptionsInDesign})');
-const slugs=['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime'];
+const slugs=['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime','anatomie-du-geste'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');const origin='https://delormeproduction.com';
 for(let i=0;i<slugs.length;i++){

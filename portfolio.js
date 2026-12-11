@@ -14,18 +14,19 @@ const toolsByProject = [
   'Photoshop / Blender\n/ ComfyUI / Illustrator',
   'Blender / DaVinci Resolve\n/ ComfyUI / Photoshop',
   'Blender\n/ DaVinci Resolve',
-  'After Effects / Photoshop\n/ Illustrator / InDesign'
+  'After Effects / Photoshop\n/ Illustrator / InDesign',
+  'DaVinci Resolve / Cavalry\n/ Illustrator'
 ];
-const labels = ['WOOD AND VOLUME','RAVAGE','POCHETTE DVD','COULOIR 53','GÉNÉRIQUE LAYLOW','BIC BROSSE','TARANTINO','PLAY TIME','STAY HOUSE'];
-const counts = [9,5,4,5,5,5,6,4,5];
-const slugBySource = ['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime'];
+const labels = ['WOOD AND VOLUME','RAVAGE','POCHETTE DVD','COULOIR 53','GÉNÉRIQUE LAYLOW','BIC BROSSE','ANATOMIE DU GESTE','PLAY TIME','TARANTINO','STAY HOUSE'];
+const counts = [9,5,4,5,5,5,6,4,5,5];
+const slugBySource = ['wood-and-volume','generique-laylow','bic-brosse','exposition-tarantino','couloir-53','ravage','pochette-dvd','stay-house','playtime','anatomie-du-geste'];
 let current = 0, lastTrigger = null, slideIndex = 0, slides = [];
 
 ordreProjets.forEach((sourceIndex,index)=>{
   const project=projets[sourceIndex], button=document.createElement('button');
   button.type='button'; button.setAttribute('aria-label',`Ouvrir le projet ${project.nom}`);
   if(index<8){button.style.left=`${(156+(index%4)*416)/1920*100}%`;button.style.top=`${(192+Math.floor(index/4)*432)/1080*100}%`;}
-  else{button.style.left=`${156/1920*100}%`;button.style.top=`${-24/500*100}%`;}
+  else{button.style.left=`${(156+(index-8)*416)/1920*100}%`;button.style.top=`${-24/500*100}%`;}
   const img=document.createElement('img'), label=document.createElement('span');
   img.src=`grille/vignette-${String(sourceIndex+1).padStart(2,'0')}.jpg`;img.alt='';img.width=img.height=360;img.loading=index<4?'eager':'lazy';
   label.textContent=`${String(index+1).padStart(2,'0')}  ${labels[index]}`;
@@ -41,7 +42,7 @@ function showSlide(){
     el.title=`Vidéo : ${project.nom}`;el.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';el.allowFullscreen=true;
     media.append(el);
     const link=document.createElement('a');link.href=`https://www.youtube.com/watch?v=${encodeURIComponent(project.video)}`;link.textContent='Regarder sur YouTube';link.target='_blank';link.rel='noopener noreferrer';media.append(link);
-  }else{el=document.createElement('img');el.className=item.type==='moodboard'?'moodboard-image':'individual-image';el.src=item.url;el.alt=item.type==='moodboard'?`Montage visuel : ${project.nom}`:`${project.nom} — visuel ${slideIndex+1}`;media.append(el);if(item.type==='moodboard' && ordreProjets[current]===8){const detail=document.createElement('img');detail.className='playtime-moodboard-detail';detail.src='images-moodboards/projet-09/05.jpg';detail.alt='';detail.setAttribute('aria-hidden','true');media.append(detail);}}
+  }else{el=document.createElement('img');el.className=item.type==='moodboard'?'moodboard-image':'individual-image';el.src=item.url;el.alt=item.type==='moodboard'?`Montage visuel : ${project.nom}`:`${project.nom} — visuel ${slideIndex+1}`;media.append(el);}
 }
 function renderProject(index){
   current=(index+ordreProjets.length)%ordreProjets.length;
