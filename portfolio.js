@@ -25,10 +25,10 @@ let current = 0, lastTrigger = null, slideIndex = 0, slides = [];
 ordreProjets.forEach((sourceIndex,index)=>{
   const project=projets[sourceIndex], button=document.createElement('button');
   button.type='button'; button.setAttribute('aria-label',`Ouvrir le projet ${project.nom}`);
-  if(index<8){button.style.left=`${(156+(index%4)*416)/1920*100}%`;button.style.top=`${(192+Math.floor(index/4)*432)/1080*100}%`;}
-  else{button.style.left=`${(156+(index-8)*416)/1920*100}%`;button.style.top=`${-24/500*100}%`;}
+  if(index<8){button.style.left=`${(48+(index%4)*461)/1920*100}%`;button.style.top=`${(145+Math.floor(index/4)*534)/1200*100}%`;}
+  else{button.style.left=`${(48+(index-8)*461)/1920*100}%`;button.style.top=`${18/540*100}%`;}
   const img=document.createElement('img'), label=document.createElement('span');
-  img.src=`grille/vignette-${String(sourceIndex+1).padStart(2,'0')}.jpg`;img.alt='';img.width=img.height=360;img.loading=index<4?'eager':'lazy';
+  img.src=`grille/vignette-${String(sourceIndex+1).padStart(2,'0')}.jpg`;img.alt='';img.width=img.height=720;img.loading=index<4?'eager':'lazy';
   label.textContent=`${String(index+1).padStart(2,'0')}  ${labels[index]}`;
   button.append(img,label);button.addEventListener('click',()=>openProject(index,button));
   (index<8?gridFirst:gridSecond).append(button);
